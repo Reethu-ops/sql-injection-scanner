@@ -1,0 +1,104 @@
+# SQL Injection Vulnerability Scanner
+
+## 1. Introduction
+
+SQL Injection is one of the most common web application security vulnerabilities. It occurs when an attacker inserts malicious SQL queries into user inputs to manipulate a database. This project demonstrates the basic concept of detecting potential SQL Injection vulnerabilities using Python.
+
+## 2. Project Objective
+
+The main objective of this project is to develop a simple SQL Injection Vulnerability Scanner that tests a given URL with common SQL Injection payloads and checks the response for database-related error messages.
+
+## 3. Scope of the Project
+
+This project helps users understand how SQL Injection attacks work and how vulnerability scanners can be used to identify potential security weaknesses in web applications. The scanner is designed for educational and learning purposes only.
+
+## 4. Tools and Technologies Used
+
+* Python 3
+* Requests Library
+* Visual Studio Code
+* GitHub
+
+## 5. Project Requirements
+
+### Hardware Requirements
+
+* Computer or Laptop
+* Internet Connection
+
+### Software Requirements
+
+* Python 3.x
+* Visual Studio Code
+* Requests Library
+
+## 6. Methodology
+
+The project follows these steps:
+
+1. The user enters a target URL.
+2. The scanner appends SQL Injection payloads to the URL.
+3. HTTP requests are sent to the target website.
+4. The response is analyzed for common database error messages.
+5. The scanner displays the results to the user.
+
+## 7. SQL Injection Payloads Used
+
+The scanner uses common SQL Injection test payloads such as:
+
+* '
+* "
+* ' OR '1'='1
+* " OR "1"="1
+* '--
+* "--
+
+These payloads are commonly used to test input validation weaknesses in web applications.
+
+## 8. Working of the Project
+
+The program accepts a URL from the user and automatically tests multiple SQL Injection payloads. It then checks the returned webpage content for database-related keywords such as:
+
+* MySQL
+* SQLite
+* Oracle
+* PostgreSQL
+* SQL Syntax Error
+
+If any of these errors are detected, the scanner reports a possible SQL Injection vulnerability.
+
+## 9. Output
+
+The scanner displays:
+
+* The payload being tested.
+* Any detected database error messages.
+* Whether a possible SQL Injection vulnerability exists.
+* Final scan status.
+
+## 10. Advantages
+
+* Easy to use.
+* Beginner-friendly.
+* Helps understand web security concepts.
+* Lightweight and simple implementation.
+* Useful for cybersecurity learning.
+
+## 11. Limitations
+
+* Detects only basic SQL Injection indicators.
+* Does not guarantee complete vulnerability assessment.
+* Depends on server responses.
+* Intended for educational purposes only.
+
+## 12. Future Enhancements
+
+* Generate detailed scan reports.
+* Export results to PDF or CSV.
+* Support multiple URLs.
+* Add GUI interface.
+* Include advanced SQL Injection detection techniques.
+
+## 13. Conclusion
+
+The SQL Injection Vulnerability Scanner is a simple cybersecurity project developed using Python. It demonstrates how common SQL Injection payloads can be tested against web applications and how responses can be analyzed for potential vulnerabilities. The project provides practical exposure to web security concepts and basic vulnerability assessment techniques.
